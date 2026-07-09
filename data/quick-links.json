@@ -1,0 +1,34 @@
+[
+  {
+    "label": "Google Classroom",
+    "url": "https://classroom.google.com"
+  },
+  {
+    "label": "School Calendar",
+    "url": "https://calendar.google.com"
+  },
+  {
+    "label": "Resources",
+    "url": "https://drive.google.com"
+  },
+  {
+    "label": "Teacher Drive",
+    "url": "https://drive.google.com"
+  },
+  {
+    "label": "Gmail",
+    "url": "https://mail.google.com"
+  },
+  {
+    "label": "Forms",
+    "url": "https://forms.google.com"
+  },
+  {
+    "label": "Docs",
+    "url": "https://docs.google.com"
+  },
+  {
+    "label": "Slides",
+    "url": "https://slides.google.com"
+  }
+]
